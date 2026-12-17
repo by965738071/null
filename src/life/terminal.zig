@@ -8,7 +8,7 @@
 //! 操作：空格暂停、R 重置、Q 退出、方向键移动视角
 
 const std = @import("std");
-const input = @import("../input.zig");
+const input = @import("input");
 const mem = std.mem;
 
 const GRID_W: u16 = 60;

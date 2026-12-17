@@ -27,7 +27,7 @@
 
 const std = @import("std");
 const mem = std.mem;
-const input = @import("../input.zig");
+const input = @import("input");
 
 // ═══════════════════════════════════════════════════════════════════════════════
 // 游戏常量

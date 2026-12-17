@@ -26,7 +26,7 @@
 
 const std = @import("std");
 const mem = std.mem;
-const input = @import("../input.zig");
+const input = @import("input");
 
 /// 最高分存储的文件名。放在当前工作目录下。
 const SCORE_FILE = ".snake_highscore";

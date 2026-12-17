@@ -4,9 +4,17 @@ pub fn build(b: *std.Build) void {
     const target = b.standardTargetOptions(.{});
     const optimize = b.standardOptimizeOption(.{});
 
+    const input_mod = b.addModule("input", .{
+        .root_source_file = b.path("src/input.zig"),
+        .target = target,
+    });
+
     const mod = b.addModule("null", .{
         .root_source_file = b.path("src/root.zig"),
         .target = target,
+        .imports = &.{
+            .{ .name = "input", .module = input_mod },
+        },
     });
 
     // ── 原生可执行文件 ──
@@ -65,6 +73,9 @@ pub fn build(b: *std.Build) void {
                 .target = target,
                 .optimize = optimize,
                 .link_libc = link_libc,
+                .imports = &.{
+                    .{ .name = "input", .module = input_mod },
+                },
             }),
         });
 

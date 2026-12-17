@@ -5,7 +5,7 @@ const Io = std.Io;
 
 pub const arena = @import("arena.zig");
 pub const brainfuck = @import("brainfuck.zig");
-pub const input = @import("input.zig");
+pub const input = @import("input");
 
 const snake = @import("snake/terminal.zig");
 const tetris = @import("tetris/terminal.zig");
